@@ -1,10 +1,10 @@
-"""Pizza From the Bathroom — a smoke detector reviews Dana's dinner."""
+"""Grandma Is Still Filming the Ceiling — a smoke detector reviews Maya's birthday cake."""
 
 import os
 
 ENTRY = (
-    "One star: I screamed for six minutes while Dana fanned me with a tea towel, "
-    "the garlic bread cremated, and her date quietly ordered pizza from the bathroom."
+    "Dessert: me, screaming, zero stars. At candle nine of Maya's birthday cake, "
+    "fourteen guests ate theirs on the porch; Grandma is still filming the ceiling."
 )
 
 
