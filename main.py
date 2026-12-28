@@ -1,10 +1,11 @@
-"""Grandma Is Still Filming the Ceiling — a smoke detector reviews Maya's birthday cake."""
+"""Not a Dinner Bell — a kitchen smoke detector reviews Sam's fish fingers."""
 
 import os
 
 ENTRY = (
-    "Dessert: me, screaming, zero stars. At candle nine of Maya's birthday cake, "
-    "fourteen guests ate theirs on the porch; Grandma is still filming the ceiling."
+    "Smoke detector's review: not a dinner bell — I rang eleven minutes while "
+    "smoke poured off Sam's fish fingers; three neighbours are still outside "
+    "holding plates."
 )
 
 
